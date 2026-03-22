@@ -1,0 +1,68 @@
+[
+    {
+        "user_id": "6494175766",
+        "date": "Bugun",
+        "time": "16:00",
+        "table_type": "2 kishilik",
+        "food": "Burger",
+        "drink": "Choy",
+        "salad": "Olivye",
+        "dessert": "Tort",
+        "total": 103000
+    },
+    {
+        "user_id": "6494175766",
+        "date": "Ertaga",
+        "time": "16:00",
+        "table_type": "10 kishilik",
+        "food": "Lag'mon",
+        "drink": "Fanta",
+        "salad": "Achchiq-chuchuk",
+        "dessert": "Cheesecake",
+        "total": 130000
+    },
+    {
+        "user_id": "6494175766",
+        "date": "Bugun",
+        "time": "12:00",
+        "table_type": "10 kishilik",
+        "food": "Burger",
+        "drink": "Choy",
+        "salad": "Olivye",
+        "dessert": "Cheesecake",
+        "total": 135000
+    },
+    {
+        "user_id": "6494175766",
+        "date": "Bugun",
+        "time": "12:00",
+        "table_type": "10 kishilik",
+        "food": "Burger",
+        "drink": "Choy",
+        "salad": "Olivye",
+        "dessert": "Cheesecake",
+        "total": 135000
+    },
+    {
+        "user_id": "6494175766",
+        "date": "Bugun",
+        "time": "12:00",
+        "table_type": "4 kishilik",
+        "food": "Osh",
+        "drink": "Fanta",
+        "salad": "Sezar",
+        "dessert": "Muzqaymoq",
+        "total": 104000
+    },
+    {
+        "user_id": "6494175766",
+        "date": "Bugun",
+        "time": "20:00",
+        "table_type": "10 kishilik",
+        "food": "Somsa - 12000 so'm",
+        "drink": "Moxito - 18000 so'm",
+        "salad": "Vinegret - 14000 so'm",
+        "dessert": "Medovik - 26000 so'm",
+        "total": 120000
+    }
+]
